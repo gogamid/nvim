@@ -28,19 +28,19 @@ return {
     -- picker enabled for non-file operations (pomodoro, git, LSP, etc.)
     -- file finding and grep handled by fff.nvim
     picker = {
-      matcher = {
-        sort_empty = false, -- sort results when the search string is empty
-        fuzzy = false,
-        smartcase = true,
-        ignorecase = true,
-        filename_bonus = true, -- give bonus for matching file names (last part of the path)
-        file_pos = true, -- support patterns like `file:line:col` and `file:line`
-        -- the bonusses below, possibly require string concatenation and path normalization,
-        -- so this can have a performance impact for large lists and increase memory usage
-        frecency = true,
-        cwd_bonus = false,
-        history_bonus = false,
-      },
+      -- matcher = {
+      --   sort_empty = false, -- sort results when the search string is empty
+      --   fuzzy = false,
+      --   smartcase = true,
+      --   ignorecase = true,
+      --   filename_bonus = true, -- give bonus for matching file names (last part of the path)
+      --   file_pos = true, -- support patterns like `file:line:col` and `file:line`
+      --   -- the bonusses below, possibly require string concatenation and path normalization,
+      --   -- so this can have a performance impact for large lists and increase memory usage
+      --   frecency = true,
+      --   cwd_bonus = false,
+      --   history_bonus = false,
+      -- },
       sources = {
         git_log = git_options,
         git_log_file = git_options,
