@@ -201,7 +201,7 @@ return {
           hints = { constantValues = true, ignoredError = true },
           usePlaceholders = true,
           completeUnimported = true,
-          directoryFilters = { "-.git", "-.vscode", "-.idea", "-.vscode-test", "-node_modules" },
+          directoryFilters = { "-.git", "-.vscode", "-.idea", "-.vscode-test", "-node_modules", "-worktrees" },
           diagnosticsTrigger = "Save",
         },
       },
